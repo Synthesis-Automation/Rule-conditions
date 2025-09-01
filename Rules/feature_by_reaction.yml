@@ -1,0 +1,19 @@
+# features.yml
+global:
+  - mw
+  - logP
+  - hetero_ratio
+  - tpsa
+amide_coupling:
+  - acid_pKa
+  - amine_pKb
+  - delta_pKa
+  - acid_alpha_chiral       # Boolean
+  - acid_b5_sterimol        # Steric bulk
+  - amine_secondary_bool
+  - amine_aromatic_bool
+suzuki:
+  - halide_class            # Cl/Br/I
+  - boronate_type           # B(OH)2 vs pinacol
+  - heteroatom_count
+  - aryl_electron_score

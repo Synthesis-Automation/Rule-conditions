@@ -1,0 +1,73 @@
+name,smiles,expected_type,detected_type,type_match,success,error,description,feature_derivative_class,feature_carbonyl_carbon_charge,feature_heteroatom_charge,feature_leaving_group_identity,feature_predicted_pKa,feature_halogen_identity,feature_halogen_bond_strength_proxy,feature_electron_withdrawing_substituent_count,feature_electron_donating_substituent_count,feature_substituent_positions,feature_degree_of_substitution,feature_nitrogen_hybridization,feature_nucleophilicity_parameter
+Acetic_acid,CC(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Simple aliphatic carboxylic acid,carboxylic_acid,0.45,-0.4,hydroxyl,4.0,,,,,,,,
+Propionic_acid,CCC(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Propionic acid,carboxylic_acid,0.45,-0.4,hydroxyl,4.0,,,,,,,,
+Butyric_acid,CCCC(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Butyric acid,carboxylic_acid,0.45,-0.4,hydroxyl,4.0,,,,,,,,
+Benzoic_acid,c1ccc(C(=O)O)cc1,carboxylic_acid,carboxylic_acid,True,True,,Aromatic carboxylic acid,carboxylic_acid,0.45,-0.4,hydroxyl,3.7,,,,,,,,
+p-Toluic_acid,Cc1ccc(C(=O)O)cc1,carboxylic_acid,carboxylic_acid,True,True,,para-Toluic acid,carboxylic_acid,0.45,-0.4,hydroxyl,4.0,,,,,,,,
+m-Nitrobenzoic_acid,O=C(O)c1cccc([N+](=O)[O-])c1,carboxylic_acid,carboxylic_acid,True,True,,meta-Nitrobenzoic acid,carboxylic_acid,0.55,-0.4,hydroxyl,3.0,,,,,,,,
+Salicylic_acid,O=C(O)c1ccccc1O,carboxylic_acid,carboxylic_acid,True,True,,Salicylic acid (ortho-hydroxybenzoic acid),carboxylic_acid,0.45,-0.4,hydroxyl,4.0,,,,,,,,
+Phthalic_acid,O=C(O)c1ccccc1C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Phthalic acid (dicarboxylic),carboxylic_acid,0.5,-0.4,hydroxyl,3.5,,,,,,,,
+Formic_acid,C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Formic acid,carboxylic_acid,0.45,-0.4,hydroxyl,4.0,,,,,,,,
+Oxalic_acid,C(=O)(C(=O)O)O,carboxylic_acid,carboxylic_acid,True,True,,Oxalic acid,carboxylic_acid,0.5,-0.4,hydroxyl,3.8,,,,,,,,
+Malonic_acid,C(C(=O)O)C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Malonic acid,carboxylic_acid,0.5,-0.4,hydroxyl,3.8,,,,,,,,
+Succinic_acid,C(CC(=O)O)C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Succinic acid,carboxylic_acid,0.5,-0.4,hydroxyl,3.8,,,,,,,,
+Glutaric_acid,C(CCC(=O)O)C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Glutaric acid,carboxylic_acid,0.5,-0.4,hydroxyl,3.8,,,,,,,,
+Adipic_acid,C(CCCC(=O)O)C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Adipic acid,carboxylic_acid,0.5,-0.4,hydroxyl,3.8,,,,,,,,
+Fumaric_acid,C(=C/C(=O)O)\C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Fumaric acid (trans-alkene),carboxylic_acid,0.5,-0.4,hydroxyl,3.8,,,,,,,,
+Maleic_acid,C(=C\C(=O)O)/C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Maleic acid (cis-alkene),carboxylic_acid,0.5,-0.4,hydroxyl,3.8,,,,,,,,
+Cinnamic_acid,C1=CC=C(C=C1)/C=C/C(=O)O,carboxylic_acid,carboxylic_acid,True,True,,Cinnamic acid,carboxylic_acid,0.45,-0.4,hydroxyl,4.0,,,,,,,,
+Lactic_acid,CC(C(=O)O)O,carboxylic_acid,carboxylic_acid,True,True,,Lactic acid (α-hydroxy acid),carboxylic_acid,0.45,-0.4,hydroxyl,4.6,,,,,,,,
+Mandelic_acid,C1=CC=C(C=C1)C(C(=O)O)O,carboxylic_acid,carboxylic_acid,True,True,,Mandelic acid,carboxylic_acid,0.45,-0.4,hydroxyl,4.6,,,,,,,,
+Tartaric_acid,C(C(C(=O)O)O)(C(=O)O)O,carboxylic_acid,carboxylic_acid,True,True,,Tartaric acid,carboxylic_acid,0.5,-0.4,hydroxyl,5.0,,,,,,,,
+Chlorobenzene,c1ccc(Cl)cc1,aryl_halide,aryl_halide,True,True,,Chlorobenzene,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 0, 'meta': 0, 'para': 0}",,,
+Bromobenzene,c1ccc(Br)cc1,aryl_halide,aryl_halide,True,True,,Bromobenzene,,,,,,bromine,80.0,0.0,0.0,"{'ortho': 0, 'meta': 0, 'para': 0}",,,
+Iodobenzene,c1ccc(I)cc1,aryl_halide,aryl_halide,True,True,,Iodobenzene,,,,,,iodine,65.0,0.0,0.0,"{'ortho': 0, 'meta': 0, 'para': 0}",,,
+Fluorobenzene,c1ccc(F)cc1,aryl_halide,aryl_halide,True,True,,Fluorobenzene,,,,,,fluorine,130.0,0.0,0.0,"{'ortho': 0, 'meta': 0, 'para': 0}",,,
+o-Dichlorobenzene,c1ccc(Cl)c(Cl)c1,aryl_halide,aryl_halide,True,True,,ortho-Dichlorobenzene,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 1, 'meta': 0, 'para': 0}",,,
+m-Dichlorobenzene,c1cc(Cl)cc(Cl)c1,aryl_halide,aryl_halide,True,True,,meta-Dichlorobenzene,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 0, 'meta': 1, 'para': 0}",,,
+p-Dichlorobenzene,c1cc(Cl)ccc1Cl,aryl_halide,aryl_halide,True,True,,para-Dichlorobenzene,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 0, 'meta': 0, 'para': 1}",,,
+o-Chlorotoluene,Cc1ccccc1Cl,aryl_halide,aryl_halide,True,True,,ortho-Chlorotoluene,,,,,,chlorine,95.0,0.0,1.0,"{'ortho': 1, 'meta': 0, 'para': 0}",,,
+m-Chlorotoluene,Cc1cccc(Cl)c1,aryl_halide,aryl_halide,True,True,,meta-Chlorotoluene,,,,,,chlorine,95.0,0.0,1.0,"{'ortho': 0, 'meta': 1, 'para': 0}",,,
+p-Chlorotoluene,Cc1ccc(Cl)cc1,aryl_halide,aryl_halide,True,True,,para-Chlorotoluene,,,,,,chlorine,95.0,0.0,1.0,"{'ortho': 0, 'meta': 0, 'para': 1}",,,
+o-Chloroaniline,Nc1ccccc1Cl,aryl_halide,amine,False,True,,ortho-Chloroaniline,,,,,9.5,,,1.0,,,1.0,sp2,4.17
+m-Chloroaniline,Nc1cccc(Cl)c1,aryl_halide,amine,False,True,,meta-Chloroaniline,,,,,9.5,,,1.0,,,1.0,sp2,4.17
+p-Chloroaniline,Nc1ccc(Cl)cc1,aryl_halide,amine,False,True,,para-Chloroaniline,,,,,9.5,,,1.0,,,1.0,sp2,4.17
+o-Chlorophenol,Oc1ccccc1Cl,aryl_halide,aryl_halide,True,True,,ortho-Chlorophenol,,,,,,chlorine,95.0,0.0,1.0,"{'ortho': 1, 'meta': 0, 'para': 0}",,,
+m-Chlorophenol,Oc1cccc(Cl)c1,aryl_halide,aryl_halide,True,True,,meta-Chlorophenol,,,,,,chlorine,95.0,0.0,1.0,"{'ortho': 0, 'meta': 1, 'para': 0}",,,
+p-Chlorophenol,Oc1ccc(Cl)cc1,aryl_halide,aryl_halide,True,True,,para-Chlorophenol,,,,,,chlorine,95.0,0.0,1.0,"{'ortho': 0, 'meta': 0, 'para': 1}",,,
+o-Chloronitrobenzene,O=[N+]([O-])c1ccccc1Cl,aryl_halide,aryl_halide,True,True,,ortho-Chloronitrobenzene,,,,,,chlorine,95.0,1.0,1.0,"{'ortho': 1, 'meta': 0, 'para': 0}",,,
+m-Chloronitrobenzene,O=[N+]([O-])c1cccc(Cl)c1,aryl_halide,aryl_halide,True,True,,meta-Chloronitrobenzene,,,,,,chlorine,95.0,1.0,1.0,"{'ortho': 0, 'meta': 1, 'para': 0}",,,
+p-Chloronitrobenzene,O=[N+]([O-])c1ccc(Cl)cc1,aryl_halide,aryl_halide,True,True,,para-Chloronitrobenzene,,,,,,chlorine,95.0,1.0,1.0,"{'ortho': 0, 'meta': 0, 'para': 1}",,,
+2-Chloropyridine,c1cc(Cl)ncc1,aryl_halide,amine,False,True,,2-Chloropyridine (heteroaromatic),,,,,8.0,,,3.0,,,2.0,sp2,3.75
+3-Chloropyridine,c1cc(ncc1)Cl,aryl_halide,amine,False,True,,3-Chloropyridine (heteroaromatic),,,,,8.0,,,3.0,,,2.0,sp2,3.75
+4-Chloropyridine,c1cncc(Cl)c1,aryl_halide,amine,False,True,,4-Chloropyridine (heteroaromatic),,,,,8.0,,,3.0,,,2.0,sp2,3.75
+2-Chlorothiophene,c1cc(Cl)sc1,aryl_halide,aryl_halide,True,True,,2-Chlorothiophene (heteroaromatic),,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 0, 'meta': 1, 'para': 0}",,,
+3-Chlorothiophene,c1csc(Cl)c1,aryl_halide,aryl_halide,True,True,,3-Chlorothiophene (heteroaromatic),,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 0, 'meta': 1, 'para': 0}",,,
+1-Chloronaphthalene,c1ccc2c(c1)ccc(Cl)c2,aryl_halide,aryl_halide,True,True,,1-Chloronaphthalene,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 0, 'meta': 0, 'para': 0}",,,
+2-Chloronaphthalene,c1cc2ccc(Cl)cc2cc1,aryl_halide,aryl_halide,True,True,,2-Chloronaphthalene,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 0, 'meta': 0, 'para': 0}",,,
+4-Chlorobiphenyl,c1ccc(cc1)c2ccc(Cl)cc2,aryl_halide,aryl_halide,True,True,,4-Chlorobiphenyl,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 0, 'meta': 0, 'para': 0}",,,
+2-Bromotoluene,Cc1ccccc1Br,aryl_halide,aryl_halide,True,True,,2-Bromotoluene,,,,,,bromine,80.0,0.0,1.0,"{'ortho': 1, 'meta': 0, 'para': 0}",,,
+3-Bromotoluene,Cc1cccc(Br)c1,aryl_halide,aryl_halide,True,True,,3-Bromotoluene,,,,,,bromine,80.0,0.0,1.0,"{'ortho': 0, 'meta': 1, 'para': 0}",,,
+4-Bromotoluene,Cc1ccc(Br)cc1,aryl_halide,aryl_halide,True,True,,4-Bromotoluene,,,,,,bromine,80.0,0.0,1.0,"{'ortho': 0, 'meta': 0, 'para': 1}",,,
+Pentachlorobenzene,c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,aryl_halide,aryl_halide,True,True,,Pentachlorobenzene,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 1, 'meta': 2, 'para': 1}",,,
+Hexachlorobenzene,c1(Cl)c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,aryl_halide,aryl_halide,True,True,,Hexachlorobenzene,,,,,,chlorine,95.0,0.0,0.0,"{'ortho': 2, 'meta': 2, 'para': 1}",,,
+Methylamine,CN,amine,amine,True,True,,Primary aliphatic amine,,,,,10.5,,,0.0,,,1.0,sp3,8.01
+Ethylamine,CCN,amine,amine,True,True,,Primary aliphatic amine,,,,,10.5,,,0.0,,,1.0,sp3,7.24
+Diethylamine,CCNCC,amine,amine,True,True,,Secondary aliphatic amine,,,,,10.0,,,0.0,,,2.0,sp3,5.78
+Triethylamine,CCN(CC)CC,amine,amine,True,True,,Tertiary aliphatic amine,,,,,9.5,,,0.0,,,3.0,sp3,4.72
+Aniline,c1ccc(N)cc1,amine,amine,True,True,,Primary aromatic amine,,,,,9.5,,,0.0,,,1.0,sp2,4.92
+N-Methylaniline,CNc1ccccc1,amine,amine,True,True,,Secondary aromatic amine,,,,,9.0,,,0.0,,,2.0,sp2,4.34
+N-N-Dimethylaniline,CN(C)c1ccccc1,amine,amine,True,True,,Tertiary aromatic amine,,,,,8.5,,,0.0,,,3.0,sp2,3.84
+Benzylamine,NCc1ccccc1,amine,amine,True,True,,Primary benzylamine,,,,,10.5,,,0.0,,,1.0,sp3,5.07
+Phenethylamine,NCCc1ccccc1,amine,amine,True,True,,Primary phenethylamine,,,,,10.5,,,0.0,,,1.0,sp3,4.75
+Morpholine,C1COCCN1,amine,amine,True,True,,Secondary cyclic amine,,,,,10.0,,,0.0,,,2.0,sp3,5.34
+Piperidine,C1CCNCC1,amine,amine,True,True,,Secondary cyclic amine,,,,,10.0,,,0.0,,,2.0,sp3,5.4
+Pyrrolidine,C1CCNC1,amine,amine,True,True,,Secondary cyclic amine,,,,,10.0,,,0.0,,,2.0,sp3,5.84
+Acetamide,CC(=O)N,amine,amine,True,True,,Primary amide,,,,,10.5,,,1.0,,,1.0,sp2,6.6
+N-Methylacetamide,CNC(=O)C,amine,amine,True,True,,Secondary amide,,,,,10.0,,,1.0,,,2.0,sp2,5.78
+N-N-Dimethylacetamide,CN(C)C(=O)C,amine,amine,True,True,,Tertiary amide,,,,,9.5,,,1.0,,,3.0,sp2,5.08
+Methanesulfonamide,CS(=O)(=O)N,amine,amine,True,True,,Primary sulfonamide,,,,,10.5,,,1.0,,,1.0,sp3,5.38
+Acetaldimine,CC=N,amine,amine,True,True,,Simple imine,,,,,10.5,,,0.0,,,1.0,sp2,7.34
+Pyrrole,c1cc[nH]c1,amine,amine,True,True,,Aromatic heterocycle,,,,,8.0,,,2.0,,,2.0,sp2,4.79
+Imidazole,c1c[nH]cn1,amine,amine,True,True,,Aromatic heterocycle,,,,,8.0,,,4.0,,,2.0,sp2,4.76
+Indole,c1ccc2[nH]ccc2c1,amine,amine,True,True,,Fused aromatic heterocycle,,,,,8.0,,,2.0,,,2.0,sp2,3.68

@@ -1,0 +1,124 @@
+name,smiles,expected_class,description
+Methylamine,CN,aliphatic amine,Primary aliphatic amine
+Ethylamine,CCN,aliphatic amine,Primary aliphatic amine
+Propylamine,CCCN,aliphatic amine,Primary aliphatic amine
+Butylamine,CCCCN,aliphatic amine,Primary aliphatic amine
+Isopropylamine,CC(C)N,aliphatic amine,Primary branched aliphatic amine
+tert-Butylamine,CC(C)(C)N,aliphatic amine,Primary tertiary aliphatic amine
+Cyclohexylamine,C1CCC(N)CC1,aliphatic amine,Primary cyclic aliphatic amine
+Dimethylamine,CNC,aliphatic amine,Secondary aliphatic amine
+Diethylamine,CCNCC,aliphatic amine,Secondary aliphatic amine
+Dipropylamine,CCCNCCC,aliphatic amine,Secondary aliphatic amine
+Methylethylamine,CCNC,aliphatic amine,Secondary mixed aliphatic amine
+Pyrrolidine,C1CCNC1,aliphatic amine,Secondary cyclic aliphatic amine
+Piperidine,C1CCNCC1,aliphatic amine,Secondary cyclic aliphatic amine
+Morpholine,C1COCCN1,aliphatic amine,Secondary cyclic amine with ether
+Trimethylamine,CN(C)C,aliphatic amine,Tertiary aliphatic amine
+Triethylamine,CCN(CC)CC,aliphatic amine,Tertiary aliphatic amine
+N-Methyldiethylamine,CCN(C)CC,aliphatic amine,Tertiary mixed aliphatic amine
+N-Methylpyrrolidine,CN1CCCC1,aliphatic amine,Tertiary cyclic aliphatic amine
+N-Methylpiperidine,CN1CCCCC1,aliphatic amine,Tertiary cyclic aliphatic amine
+N-Methylmorpholine,CN1CCOCC1,aliphatic amine,Tertiary cyclic amine with ether
+Quinuclidine,C1CC2CCN1CC2,aliphatic amine,Tertiary bridged cyclic amine
+DABCO,C1CN2CCN1CC2,aliphatic amine,Tertiary bicyclic diamine
+Hexamethylenetetramine,C1N2CN3CN1CN(C2)C3,aliphatic amine,Cage-like tertiary amine
+Aniline,c1ccc(N)cc1,aromatic amine,Primary aromatic amine
+p-Toluidine,Cc1ccc(N)cc1,aromatic amine,Primary aromatic amine with methyl
+m-Toluidine,Cc1cccc(N)c1,aromatic amine,Primary aromatic amine with methyl meta
+o-Toluidine,Cc1ccccc1N,aromatic amine,Primary aromatic amine with methyl ortho
+p-Anisidine,COc1ccc(N)cc1,aromatic amine,Primary aromatic amine with methoxy
+p-Chloroaniline,Nc1ccc(Cl)cc1,aromatic amine,Primary aromatic amine with chloro
+p-Bromoaniline,Nc1ccc(Br)cc1,aromatic amine,Primary aromatic amine with bromo
+p-Fluoroaniline,Nc1ccc(F)cc1,aromatic amine,Primary aromatic amine with fluoro
+p-Iodoaniline,Nc1ccc(I)cc1,aromatic amine,Primary aromatic amine with iodo
+p-Nitroaniline,Nc1ccc([N+](=O)[O-])cc1,aromatic amine,Primary aromatic amine with nitro
+2-Aminopyridine,Nc1ccccn1,aromatic amine,Primary heteroaromatic amine
+3-Aminopyridine,Nc1cccnc1,aromatic amine,Primary heteroaromatic amine
+4-Aminopyridine,Nc1ccncc1,aromatic amine,Primary heteroaromatic amine
+2-Aminopyrimidine,Nc1ncccn1,aromatic amine,Primary diheteroaromatic amine
+N-Methylaniline,CNc1ccccc1,aromatic amine,Secondary aromatic amine
+N-Ethylaniline,CCNc1ccccc1,aromatic amine,Secondary aromatic amine
+N-Phenylmethylamine,NCc1ccccc1,aromatic amine,Primary benzylamine
+N-Phenylethylamine,NCCc1ccccc1,aromatic amine,Primary phenethylamine
+Diphenylamine,c1ccc(Nc2ccccc2)cc1,aromatic amine,Secondary diaromatic amine
+N-Methyldiphenylamine,CN(c1ccccc1)c2ccccc2,aromatic amine,Tertiary diaromatic amine
+Triphenylamine,c1ccc(N(c2ccccc2)c3ccccc3)cc1,aromatic amine,Tertiary triaromatic amine
+Carbazole,c1ccc2c(c1)[nH]c3ccccc23,aromatic amine,Secondary fused aromatic amine
+N-Methylcarbazole,Cn1c2ccccc2c3ccccc13,aromatic amine,Tertiary fused aromatic amine
+Indoline,C1CC2=CC=CC=C2N1,aromatic amine,Secondary reduced aromatic amine
+N-Methylindoline,CN1CCc2ccccc21,aromatic amine,Tertiary reduced aromatic amine
+Tetrahydroquinoline,C1CCC2=CC=CC=C2N1,aromatic amine,Secondary reduced aromatic amine
+N-Methyltetrahydroquinoline,CN1CCCc2ccccc21,aromatic amine,Tertiary reduced aromatic amine
+Acetamide,CC(=O)N,amide,Primary amide
+Propionamide,CCC(=O)N,amide,Primary amide
+Butyramide,CCCC(=O)N,amide,Primary amide
+Benzamide,NC(=O)c1ccccc1,amide,Primary aromatic amide
+N-Methylacetamide,CNC(=O)C,amide,Secondary amide
+N-Ethylacetamide,CCNC(=O)C,amide,Secondary amide
+N-Methylbenzamide,CNC(=O)c1ccccc1,amide,Secondary aromatic amide
+N-Phenylacetamide,CC(=O)Nc1ccccc1,amide,Secondary aromatic amide (acetanilide)
+N-Methylformamide,CNC=O,amide,Secondary formamide
+N-N-Dimethylacetamide,CN(C)C(=O)C,amide,Tertiary amide
+N-N-Dimethylformamide,CN(C)C=O,amide,Tertiary formamide
+N-N-Diethylacetamide,CCN(CC)C(=O)C,amide,Tertiary amide
+Formamide,NC=O,amide,Primary formamide
+Urea,NC(=O)N,amide,Primary diamide
+N-Methylurea,CNC(=O)N,amide,Mixed diamide
+N-N-Dimethylurea,CN(C)C(=O)N,amide,Tertiary diamide
+Lactam-5,NC(=O)CCCC,amide,Cyclic amide (5-membered)
+Lactam-6,NC(=O)CCCCC,amide,Cyclic amide (6-membered)
+Succinimide,O=C1CCC(=O)N1,amide,Cyclic imide
+Phthalimide,O=C1c2ccccc2C(=O)N1,amide,Aromatic cyclic imide
+Methanesulfonamide,CS(=O)(=O)N,sulfonyl amide,Primary sulfonamide
+Ethanesulfonamide,CCS(=O)(=O)N,sulfonyl amide,Primary sulfonamide
+p-Toluenesulfonamide,Cc1ccc(S(=O)(=O)N)cc1,sulfonyl amide,Primary aromatic sulfonamide
+Benzenesulfonamide,NS(=O)(=O)c1ccccc1,sulfonyl amide,Primary aromatic sulfonamide
+N-Methylmethanesulfonamide,CNS(=O)(=O)C,sulfonyl amide,Secondary sulfonamide
+N-Ethylmethanesulfonamide,CCNS(=O)(=O)C,sulfonyl amide,Secondary sulfonamide
+N-Methylbenzenesulfonamide,CNS(=O)(=O)c1ccccc1,sulfonyl amide,Secondary aromatic sulfonamide
+N-N-Dimethylmethanesulfonamide,CN(C)S(=O)(=O)C,sulfonyl amide,Tertiary sulfonamide
+N-N-Diethylbenzenesulfonamide,CCN(CC)S(=O)(=O)c1ccccc1,sulfonyl amide,Tertiary aromatic sulfonamide
+Saccharin,O=C1NS(=O)(=O)c2ccccc12,sulfonyl amide,Cyclic sulfonamide
+Acetaldehyde-imine,CC=N,imine,Simple aliphatic imine
+Propionaldehyde-imine,CCC=N,imine,Simple aliphatic imine
+Benzaldehyde-imine,c1ccc(C=N)cc1,imine,Simple aromatic imine
+N-Methylacetaldimine,CC=NC,imine,N-substituted aliphatic imine
+N-Ethylacetaldimine,CC=NCC,imine,N-substituted aliphatic imine
+N-Methylbenzaldimine,c1ccc(C=NC)cc1,imine,N-substituted aromatic imine
+N-Phenylacetaldimine,CC=Nc1ccccc1,imine,N-aromatic substituted imine
+N-Phenylbenzaldimine,c1ccc(C=Nc2ccccc2)cc1,imine,N-aromatic substituted aromatic imine
+Acetone-imine,CC(=N)C,imine,Ketone imine
+Cyclohexanone-imine,C1CCC(=N)CC1,imine,Cyclic ketone imine
+N-Methylacetone-imine,CC(=NC)C,imine,N-substituted ketone imine
+Pyrrole,c1cc[nH]c1,aromatic amine,Aromatic heterocycle with NH
+Imidazole,c1c[nH]cn1,aromatic amine,Aromatic heterocycle with NH
+Indole,c1ccc2[nH]ccc2c1,aromatic amine,Fused aromatic heterocycle with NH
+N-Methylpyrrole,Cn1cccc1,aromatic amine,N-substituted aromatic heterocycle
+N-Methylimidazole,Cn1ccnc1,aromatic amine,N-substituted aromatic heterocycle
+N-Methylindole,Cn1ccc2ccccc21,aromatic amine,N-substituted fused aromatic heterocycle
+Pyrazole,c1cn[nH]c1,aromatic amine,Aromatic heterocycle with NH
+N-Methylpyrazole,Cn1cccn1,aromatic amine,N-substituted aromatic heterocycle
+Tryptamine,NCCc1c[nH]c2ccccc12,aromatic amine,Primary amine with indole
+Serotonin,NCCc1c[nH]c2ccc(O)cc12,aromatic amine,Primary amine with substituted indole
+Histamine,NCCc1c[nH]cn1,aromatic amine,Primary amine with imidazole
+Putrescine,NCCCCN,aliphatic amine,Primary diamine
+Cadaverine,NCCCCCN,aliphatic amine,Primary diamine
+Hexamethylenediamine,NCCCCCCN,aliphatic amine,Primary diamine
+Ethylenediamine,NCCN,aliphatic amine,Primary diamine
+Propylenediamine,NCCCN,aliphatic amine,Primary diamine
+N-N-Dimethylethylenediamine,CN(C)CCN,aliphatic amine,Mixed diamine
+Spermidine,NCCCNCCCCN,aliphatic amine,Primary triamine
+Spermine,NCCCCNCCCNCCCCN,aliphatic amine,Primary tetramine
+TMEDA,CN(C)CCN(C)C,aliphatic amine,Tertiary diamine
+EDTA-tetrasodium,C(CN)N(CCN(CC(=O)[O-])CC(=O)[O-])CC(=O)[O-],aliphatic amine,Complex chelating amine
+Benzylamine,NCc1ccccc1,aliphatic amine,Primary benzyl amine
+Phenethylamine,NCCc1ccccc1,aliphatic amine,Primary phenethyl amine
+Amphetamine,CC(N)Cc1ccccc1,aliphatic amine,Primary substituted phenethyl amine
+Methamphetamine,CNC(C)Cc1ccccc1,aliphatic amine,Secondary substituted phenethyl amine
+MDMA,CNC(C)Cc1ccc2c(c1)OCO2,aliphatic amine,Secondary substituted phenethyl amine
+Ephedrine,CN(C(C)C(O)c1ccccc1),aliphatic amine,Secondary hydroxylated phenethyl amine
+Pseudoephedrine,CNC(C)C(O)c1ccccc1,aliphatic amine,Secondary hydroxylated phenethyl amine
+Tyramine,NCCc1ccc(O)cc1,aliphatic amine,Primary hydroxylated phenethyl amine
+Dopamine,NCCc1ccc(O)c(O)c1,aliphatic amine,Primary dihydroxylated phenethyl amine
+Norepinephrine,NCC(O)c1ccc(O)c(O)c1,aliphatic amine,Primary hydroxylated dopamine
+Epinephrine,CNCC(O)c1ccc(O)c(O)c1,aliphatic amine,Secondary hydroxylated dopamine

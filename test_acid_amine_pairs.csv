@@ -1,0 +1,11 @@
+acid_smiles,amine_smiles,description
+CC(=O)O,CCN,"Acetic acid + Ethylamine (simple)"
+CC(C)(C)C(=O)O,Nc1ccccc1,"Pivaloyl acid + Aniline (hindered acid + weak nucleophile)"
+c1ccc(C(=O)O)cc1,CN,"Benzoic acid + Methylamine (aromatic acid + simple amine)"
+CC(C)(C)C(=O)O,CCN,"Pivaloyl acid + Ethylamine (hindered acid + simple amine)"
+C[C@H](C(=O)O)N,CCN,"L-Alanine + Ethylamine (chiral acid)"
+CCCc1ccc(C(=O)O)cc1,Nc1ccc(Cl)cc1,"4-Butylbenzoic acid + 4-Chloroaniline (aromatic systems)"
+CC(=O)O,N,"Acetic acid + Ammonia (primary amide formation)"
+c1ccc2c(c1)cccc2C(=O)O,CN(C)C,"1-Naphthoic acid + Dimethylamine (aromatic + tertiary amine)"
+CCC(C)(C)C(=O)O,CCN(CC)CC,"2,2-Dimethylbutanoic acid + Triethylamine (hindered + tertiary)"
+O=C(O)c1ccc(F)cc1,CCN,"4-Fluorobenzoic acid + Ethylamine (electron-deficient aromatic)"

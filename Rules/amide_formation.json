@@ -1,0 +1,98 @@
+[
+  {
+    "rule_number": 1,
+    "condition_logic": "Simple acids and unhindered amines; acid has no acid-labile groups; strong activation acceptable.",
+    "recommended_system": {
+      "activation_reagent": "Acid chloride (prepared with SOCl₂ or POCl₃)",
+      "base": ["Triethylamine", "Pyridine"],
+      "solvent": ["DCM", "Toluene", "Ether"],
+      "additives": ["DMAP (for hindered anilines)"],
+      "temperature": "0–25 °C",
+      "notes": "Use cooling to manage exotherm; inorganic bases give clean reactions."
+    }
+  },
+  {
+    "rule_number": 2,
+    "condition_logic": "Chiral or acid‑sensitive acids; racemisation must be minimal.",
+    "recommended_system": {
+      "activation_reagent": ["HATU", "HBTU", "HCTU"],
+      "base": ["DIPEA", "Triethylamine"],
+      "solvent": ["MeCN", "DMF"],
+      "additives": ["HOAt or Oxyma (optional)"],
+      "temperature": "Room temperature; –20–30 °C initially for racemisation-sensitive substrates",
+      "notes": "HATU offers highest reactivity but is costly; HBTU and HCTU are more economical; PyBOP/PyAOP can be used for challenging couplings."
+    }
+  },
+  {
+    "rule_number": 3,
+    "condition_logic": "General acid–amine couplings requiring cost‑effective reagents.",
+    "recommended_system": {
+      "activation_reagent": ["DCC", "DIC", "EDCI"],
+      "base": ["N‑methylmorpholine", "DIPEA"],
+      "solvent": ["DCM", "DMF"],
+      "additives": ["HOBt or HOAt", "DMAP or 4‑PPY"],
+      "temperature": "0–25 °C",
+      "notes": "Use HOBt/HOAt to form a stable active ester; keep low temperature to prevent racemisation; DIC/EDCI have more soluble byproducts."
+    }
+  },
+  {
+    "rule_number": 4,
+    "condition_logic": "Primary amide formation or moderately hindered acids/primary amines; acid chloride is unsuitable.",
+    "recommended_system": {
+      "activation_reagent": ["Isobutyl chloroformate (mixed anhydride)", "Ethyl chloroformate"],
+      "base": ["N‑methylmorpholine (with isobutyl chloroformate)", "Triethylamine (with ethyl chloroformate)"],
+      "solvent": ["DMF (for isobutyl chloroformate)", "THF (for ethyl chloroformate)"],
+      "additives": [],
+      "temperature": "-20–0 °C during activation; 0–25 °C for coupling",
+      "notes": "Form mixed anhydride first, then add amine or ammonia; yields are moderate to good."
+    }
+  },
+  {
+    "rule_number": 5,
+    "condition_logic": "Hindered or weakly nucleophilic amines (e.g., bulky secondary amines, anilines) or electron‑deficient acids.",
+    "recommended_system": {
+      "activation_reagent": ["Sulfonyl chloride mixed anhydrides", "Acid chloride or fluoride", "High activity uronium/phosphonium salts (HATU, HCTU, PyBOP)"],
+      "base": ["K₂CO₃ (for sulfonyl chloride)", "Triethylamine or pyridine (for acyl chloride)", "None or as needed (for highly reactive reagents)"],
+      "solvent": ["Benzene (for sulfonyl chloride)", "DCM or toluene (for acyl chloride)"],
+      "additives": ["TEBAC (phase-transfer catalyst for sulfonyl chloride)", "DMAP or heat (for very hindered anilines)"],
+      "temperature": "Reflux or elevated temperature for sulfonyl chloride; 0–25 °C with cooling for acyl chlorides",
+      "notes": "Sulfonyl anhydrides are highly reactive; DMAP catalysis and heating can improve reactivity for hindered anilines."
+    }
+  },
+  {
+    "rule_number": 6,
+    "condition_logic": "Simple acetylations or symmetrical amide formation using available anhydrides.",
+    "recommended_system": {
+      "activation_reagent": "Acid anhydride (e.g., acetic anhydride)",
+      "base": "Triethylamine",
+      "solvent": "DCM",
+      "additives": ["Acid catalyst (H₂SO₄ or peroxy acid) or LiCl (optional)"],
+      "temperature": "Room temperature (2–3 h)",
+      "notes": "Slow reactions compared to acyl halides; primary amines may yield diacetylated products; used primarily for simple N‑acetylation."
+    }
+  },
+  {
+    "rule_number": 7,
+    "condition_logic": "Green chemistry / water as solvent / rapid coupling.",
+    "recommended_system": {
+      "activation_reagent": ["EDCI (no HOBt) with PS‑750‑M", "COMU with TPGS‑750‑M"],
+      "base": ["None (PS‑750‑M system)", "2,6‑Lutidine (COMU system)"],
+      "solvent": "Water or aqueous micellar medium",
+      "additives": [],
+      "temperature": "Room temperature",
+      "notes": "Reactions proceed rapidly; product often precipitates and can be isolated by filtration; media are recyclable."
+    }
+  },
+  {
+    "rule_number": 8,
+    "condition_logic": "Very mild conditions required; substrate has multiple sensitive groups or is optically active; library synthesis.",
+    "recommended_system": {
+      "activation_reagent": ["Acyl azide", "3‑Acyl‑2‑thiazolinone"],
+      "base": ["N‑methylmorpholine (for azide)"],
+      "solvent": ["DMF (for azide)", "CH₂Cl₂ or ethanol (for thiazolinone)"],
+      "additives": [],
+      "temperature": "−15–25 °C (acyl azide); room temperature for thiazolinone",
+      "notes": "Acyl azides are mild and stable toward water, but low reactivity limits use to unhindered amines; thiazolinones offer good selectivity and color change indicates completion."
+    }
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "smiles": "CCN",
+  "molecule_type": "amine",
+  "features": {
+    "degree_of_substitution": 1,
+    "nitrogen_hybridization": "sp3",
+    "predicted_pKa": 10.5,
+    "nucleophilicity_parameter": 7.24,
+    "electron_withdrawing_substituent_count": 0,
+    "electron_donating_substituent_count": 1,
+    "steric_bulk": 45.09,
+    "buried_volume_percent": 45.06,
+    "num_aromatic_connections": 0,
+    "num_heteroatom_substituents": 0,
+    "num_halogen_substituents": 0,
+    "hydrogen_bond_donors": 1,
+    "hydrogen_bond_acceptors": 1,
+    "polar_surface_area": 26.02
+  }
+}

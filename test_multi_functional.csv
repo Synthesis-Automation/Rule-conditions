@@ -1,0 +1,73 @@
+name,smiles,expected_type,description
+Acetic_acid,CC(=O)O,carboxylic_acid,Simple aliphatic carboxylic acid
+Propionic_acid,CCC(=O)O,carboxylic_acid,Propionic acid
+Butyric_acid,CCCC(=O)O,carboxylic_acid,Butyric acid
+Benzoic_acid,c1ccc(C(=O)O)cc1,carboxylic_acid,Aromatic carboxylic acid
+p-Toluic_acid,Cc1ccc(C(=O)O)cc1,carboxylic_acid,para-Toluic acid
+m-Nitrobenzoic_acid,O=C(O)c1cccc([N+](=O)[O-])c1,carboxylic_acid,meta-Nitrobenzoic acid
+Salicylic_acid,O=C(O)c1ccccc1O,carboxylic_acid,Salicylic acid (ortho-hydroxybenzoic acid)
+Phthalic_acid,O=C(O)c1ccccc1C(=O)O,carboxylic_acid,Phthalic acid (dicarboxylic)
+Formic_acid,C(=O)O,carboxylic_acid,Formic acid
+Oxalic_acid,C(=O)(C(=O)O)O,carboxylic_acid,Oxalic acid
+Malonic_acid,C(C(=O)O)C(=O)O,carboxylic_acid,Malonic acid
+Succinic_acid,C(CC(=O)O)C(=O)O,carboxylic_acid,Succinic acid
+Glutaric_acid,C(CCC(=O)O)C(=O)O,carboxylic_acid,Glutaric acid
+Adipic_acid,C(CCCC(=O)O)C(=O)O,carboxylic_acid,Adipic acid
+Fumaric_acid,C(=C/C(=O)O)\C(=O)O,carboxylic_acid,Fumaric acid (trans-alkene)
+Maleic_acid,C(=C\C(=O)O)/C(=O)O,carboxylic_acid,Maleic acid (cis-alkene)
+Cinnamic_acid,C1=CC=C(C=C1)/C=C/C(=O)O,carboxylic_acid,Cinnamic acid
+Lactic_acid,CC(C(=O)O)O,carboxylic_acid,Lactic acid (α-hydroxy acid)
+Mandelic_acid,C1=CC=C(C=C1)C(C(=O)O)O,carboxylic_acid,Mandelic acid
+Tartaric_acid,C(C(C(=O)O)O)(C(=O)O)O,carboxylic_acid,Tartaric acid
+Chlorobenzene,c1ccc(Cl)cc1,aryl_halide,Chlorobenzene
+Bromobenzene,c1ccc(Br)cc1,aryl_halide,Bromobenzene
+Iodobenzene,c1ccc(I)cc1,aryl_halide,Iodobenzene
+Fluorobenzene,c1ccc(F)cc1,aryl_halide,Fluorobenzene
+o-Dichlorobenzene,c1ccc(Cl)c(Cl)c1,aryl_halide,ortho-Dichlorobenzene
+m-Dichlorobenzene,c1cc(Cl)cc(Cl)c1,aryl_halide,meta-Dichlorobenzene
+p-Dichlorobenzene,c1cc(Cl)ccc1Cl,aryl_halide,para-Dichlorobenzene
+o-Chlorotoluene,Cc1ccccc1Cl,aryl_halide,ortho-Chlorotoluene
+m-Chlorotoluene,Cc1cccc(Cl)c1,aryl_halide,meta-Chlorotoluene
+p-Chlorotoluene,Cc1ccc(Cl)cc1,aryl_halide,para-Chlorotoluene
+o-Chloroaniline,Nc1ccccc1Cl,aryl_halide,ortho-Chloroaniline
+m-Chloroaniline,Nc1cccc(Cl)c1,aryl_halide,meta-Chloroaniline
+p-Chloroaniline,Nc1ccc(Cl)cc1,aryl_halide,para-Chloroaniline
+o-Chlorophenol,Oc1ccccc1Cl,aryl_halide,ortho-Chlorophenol
+m-Chlorophenol,Oc1cccc(Cl)c1,aryl_halide,meta-Chlorophenol
+p-Chlorophenol,Oc1ccc(Cl)cc1,aryl_halide,para-Chlorophenol
+o-Chloronitrobenzene,O=[N+]([O-])c1ccccc1Cl,aryl_halide,ortho-Chloronitrobenzene
+m-Chloronitrobenzene,O=[N+]([O-])c1cccc(Cl)c1,aryl_halide,meta-Chloronitrobenzene
+p-Chloronitrobenzene,O=[N+]([O-])c1ccc(Cl)cc1,aryl_halide,para-Chloronitrobenzene
+2-Chloropyridine,c1cc(Cl)ncc1,aryl_halide,2-Chloropyridine (heteroaromatic)
+3-Chloropyridine,c1cc(ncc1)Cl,aryl_halide,3-Chloropyridine (heteroaromatic)
+4-Chloropyridine,c1cncc(Cl)c1,aryl_halide,4-Chloropyridine (heteroaromatic)
+2-Chlorothiophene,c1cc(Cl)sc1,aryl_halide,2-Chlorothiophene (heteroaromatic)
+3-Chlorothiophene,c1csc(Cl)c1,aryl_halide,3-Chlorothiophene (heteroaromatic)
+1-Chloronaphthalene,c1ccc2c(c1)ccc(Cl)c2,aryl_halide,1-Chloronaphthalene
+2-Chloronaphthalene,c1cc2ccc(Cl)cc2cc1,aryl_halide,2-Chloronaphthalene
+4-Chlorobiphenyl,c1ccc(cc1)c2ccc(Cl)cc2,aryl_halide,4-Chlorobiphenyl
+2-Bromotoluene,Cc1ccccc1Br,aryl_halide,2-Bromotoluene
+3-Bromotoluene,Cc1cccc(Br)c1,aryl_halide,3-Bromotoluene
+4-Bromotoluene,Cc1ccc(Br)cc1,aryl_halide,4-Bromotoluene
+Pentachlorobenzene,c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,aryl_halide,Pentachlorobenzene
+Hexachlorobenzene,c1(Cl)c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,aryl_halide,Hexachlorobenzene
+Methylamine,CN,amine,Primary aliphatic amine
+Ethylamine,CCN,amine,Primary aliphatic amine
+Diethylamine,CCNCC,amine,Secondary aliphatic amine
+Triethylamine,CCN(CC)CC,amine,Tertiary aliphatic amine
+Aniline,c1ccc(N)cc1,amine,Primary aromatic amine
+N-Methylaniline,CNc1ccccc1,amine,Secondary aromatic amine
+N-N-Dimethylaniline,CN(C)c1ccccc1,amine,Tertiary aromatic amine
+Benzylamine,NCc1ccccc1,amine,Primary benzylamine
+Phenethylamine,NCCc1ccccc1,amine,Primary phenethylamine
+Morpholine,C1COCCN1,amine,Secondary cyclic amine
+Piperidine,C1CCNCC1,amine,Secondary cyclic amine
+Pyrrolidine,C1CCNC1,amine,Secondary cyclic amine
+Acetamide,CC(=O)N,amine,Primary amide
+N-Methylacetamide,CNC(=O)C,amine,Secondary amide
+N-N-Dimethylacetamide,CN(C)C(=O)C,amine,Tertiary amide
+Methanesulfonamide,CS(=O)(=O)N,amine,Primary sulfonamide
+Acetaldimine,CC=N,amine,Simple imine
+Pyrrole,c1cc[nH]c1,amine,Aromatic heterocycle
+Imidazole,c1c[nH]cn1,amine,Aromatic heterocycle
+Indole,c1ccc2[nH]ccc2c1,amine,Fused aromatic heterocycle
